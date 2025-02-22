@@ -1,7 +1,3 @@
-Got it! Let's break it down even more simply, and I'll explain everything step by step with easy-to-understand examples. I'll make sure even a primary student can grasp the concepts but still keep it professional. Here's a more detailed and friendly version of the Big-O tutorial:
-
----
-
 # **Big-O Notation: A Simple Guide for Everyone!**
 
 Big-O notation is a way to talk about how fast or slow things happen in a program, depending on how much stuff the program has to work with. It's like saying, "How much longer will it take if I have 10 things? 100 things? 1,000 things?"
